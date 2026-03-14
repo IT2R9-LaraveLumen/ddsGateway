@@ -22,8 +22,8 @@ $router->get('/', function () use ($router) {
 $router->get('/users1', 'User1Controller@index');
 $router->post('/users1', 'User1Controller@add');
 $router->get('/users1/{id}', 'User1Controller@show');
-$router->put('/users1/{id}', 'User1Controller@update');
-$router->delete('/users1/{id}', 'User1Controller@delete');
+$router->put('/users1/{id}', 'User1Controller@update');     // target ID for update
+$router->delete('/users1/{id}', 'User1Controller@delete');  
 
 
 // Api gateway routes for site2 users
